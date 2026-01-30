@@ -94,7 +94,7 @@ char filespec[7][100];		/* [0]: device:ufd. */
 				/* [1-5]: sfd's, stored directly here. */
 				/* [6]: file.ext */
 
-char cname[100];		/* Canonical name. */
+char cname[1024];		/* Canonical name. */
 
 
 void print_usage (FILE *f)
@@ -774,4 +774,3 @@ int main (int argc, char *argv[])
 
   return (0);
 }
-
