@@ -85,7 +85,6 @@ char **patterns = 0;     /* Filename match patterns */
 int numpats = 0;         /* Number of patterns */
 char *expression = 0;
 char *re_comp_error;     /* Error message from re_comp() */
-extern char *re_comp();
 
 #if defined(__APPLE__) || defined(__OpenBSD__) || defined(__CYGWIN__)
 static regex_t re_regexp;
@@ -1038,4 +1037,3 @@ unsigned t;
     return (getleft(ticks) * DAY) + secs;
 }
 #endif
-
